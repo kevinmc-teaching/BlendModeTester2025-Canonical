@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlendModeTester2025 </title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <h1>blend mode tester</h1>
+    <button class="btn-mode">choose mode</button>
+    <button class="btn-greyscale">greyscale images</button>
+    <button class="btn-close">close panels</button>
+  </header>
+
+  <div class="menu-main-wrapper">
+    <form action="" class="mode-picker">
+      <label>
+        <span class="label-text">Normal</span>
+        <input type="radio" name="blendmode" id="normal" value="normal">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Multiply</span>
+        <input type="radio" name="blendmode" id="multiply" value="multiply">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Color</span>
+        <input type="radio" name="blendmode" id="color" value="color">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Screen</span>
+        <input type="radio" name="blendmode" id="screen" value="screen">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Overlay</span>
+        <input type="radio" name="blendmode" id="overlay" value="overlay">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Darken</span>
+        <input type="radio" name="blendmode" id="darken" value="darken">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Lighten</span>
+        <input type="radio" name="blendmode" id="lighten" value="lighten">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Color-Dodge</span>
+        <input type="radio" name="blendmode" id="color-dodge" value="color-dodge">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Color-Burn</span>
+        <input type="radio" name="blendmode" id="color-burn" value="color-burn">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Soft-Light</span>
+        <input type="radio" name="blendmode" id="soft-light" value="soft-light">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Hard-Light</span>
+        <input type="radio" name="blendmode" id="hard-light" value="hard-light">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Exclusion</span>
+        <input type="radio" name="blendmode" id="exclusion" value="exclusion">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Saturation</span>
+        <input type="radio" name="blendmode" id="saturation" value="saturation">
+        <span class="stylized-button"></span>
+      </label>
+      <label>
+        <span class="label-text">Luminosity</span>
+        <input type="radio" name="blendmode" id="luminosity" value="luminosity">
+        <span class="stylized-button"></span>
+      </label>
+      <label for="" class="color-picker-label">
+        <div class="color-picker-title">Choose Custom Color.</div>
+        <input type="color" id="color-picker" class="color-picker">
+      </label>
+    </form>
+    <main>
+      <div class="main-inner-wrapper">
+        <figure>
+          <img src="images/2560/img-1.webp" alt="" srcset="images/600/img-1.webp 600w, images/900/img-1.webp 900w, images/1600/img-1.webp 1600w, images/2560/img-1.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-2.webp" alt="" srcset="images/600/img-2.webp 600w, images/900/img-2.webp 900w, images/1600/img-2.webp 1600w, images/2560/img-2.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-3.webp" alt="" srcset="images/600/img-3.webp 600w, images/900/img-3.webp 900w, images/1600/img-3.webp 1600w, images/2560/img-3.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-4.webp" alt="" srcset="images/600/img-4.webp 600w, images/900/img-4.webp 900w, images/1600/img-4.webp 1600w, images/2560/img-4.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-5.webp" alt="" srcset="images/600/img-5.webp 600w, images/900/img-5.webp 900w, images/1600/img-5.webp 1600w, images/2560/img-5.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-6.webp" alt="" srcset="images/600/img-6.webp 600w, images/900/img-6.webp 900w, images/1600/img-6.webp 1600w, images/2560/img-6.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-7.webp" alt="" srcset="images/600/img-7.webp 600w, images/900/img-7.webp 900w, images/1600/img-7.webp 1600w, images/2560/img-7.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-8.webp" alt="" srcset="images/600/img-8.webp 600w, images/900/img-8.webp 900w, images/1600/img-8.webp 1600w, images/2560/img-8.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-9.webp" alt="" srcset="images/600/img-9.webp 600w, images/900/img-9.webp 900w, images/1600/img-9.webp 1600w, images/2560/img-9.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-10.webp" alt="" srcset="images/600/img-10.webp 600w, images/900/img-10.webp 900w, images/1600/img-10.webp 1600w, images/2560/img-10.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-11.webp" alt="" srcset="images/600/img-11.webp 600w, images/900/img-11.webp 900w, images/1600/img-11.webp 1600w, images/2560/img-11.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="images/2560/img-12.webp" alt="" srcset="images/600/img-12.webp 600w, images/900/img-12.webp 900w, images/1600/img-12.webp 1600w, images/2560/img-12.webp 2560w" sizes="(min-width: 1200px) 25vw, (min-width:900px) 33.33vw, (min-width:600px) 50vw, 100vw">
+          <figcaption>
+            <span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      <span class="footer-display-title">current blend mode:</span>
+      <span class="footer-display-text">normal</span>
+    </p>
+  </footer>
+</body>
+
+</html>
